@@ -12,7 +12,11 @@ Outside work, I build zero-dependency UI primitives and AI developer tools.
 **Recent Open Source**
 
 <!-- OSS:START -->
-- [vitejs/vite#22687](https://github.com/vitejs/vite/pull/22687): Fix module ID handling for multiple null bytes
+- [nuxt/nuxt#37375](https://github.com/nuxt/nuxt/pull/37375): fix(nitro): don't strip comma-joined `_importMeta_` stubs from vue packages
+- [vitejs/vite#22687](https://github.com/vitejs/vite/pull/22687): fix: escape ids with multiple null bytes
+- [Anchal789/Org-Drive#5](https://github.com/Anchal789/Org-Drive/pull/5): dx: integrate react-doctor, harden pnpm policies, tighten biome rules
+- [vishal-rathod-07/react-kanban-board#7](https://github.com/vishal-rathod-07/react-kanban-board/pull/7): refactor: update react-dnd dependencies and optimize components
+- [vishal-rathod-07/react-kanban-board#5](https://github.com/vishal-rathod-07/react-kanban-board/pull/5): Feat/update react 19
 <!-- OSS:END -->
 
 **Latest Writing**
