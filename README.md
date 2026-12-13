@@ -4,6 +4,7 @@ Outside work, I build zero-dependency UI primitives and AI developer tools.
 
 **Building**
 
+- [**fumes**](https://github.com/SujalXplores/fumes): Shows how much of each free tier your side projects have used on Vercel, Cloudflare and Supabase, and when each one runs out. Local CLI, zero dependencies.
 - [**wrack**](https://github.com/SujalXplores/wrack): Shows what an AI coding agent left on your machine (brew packages, shell config lines, LaunchAgents, open ports, Docker) and puts it back. Single Go binary, zero dependencies.
 - [**Faber UI**](https://faber-ui.vercel.app): 60 React components on Base UI and Tailwind CSS v4. 122 design tokens, zero runtime dependencies.
 - [**v0.diy**](https://github.com/SujalXplores/v0.diy): Self-hosted AI React component generator with live preview.
