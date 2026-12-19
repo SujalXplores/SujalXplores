@@ -48,7 +48,3 @@
     <img width="48%" alt="Productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sujalxplores&theme=github&utcOffset=5.5">
   </picture>
 </p>
-
-<p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=SujalXplores&amp;label=Profile%20views&amp;color=586069&amp;style=flat">
-</p>
