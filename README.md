@@ -28,23 +28,27 @@
 
 **Stats**
 
-<p>
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sujalxplores&theme=github_dark">
-    <img height="170" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sujalxplores&theme=github">
+    <img width="48%" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sujalxplores&theme=github">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sujalxplores&theme=github_dark">
-    <img height="170" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sujalxplores&theme=github">
+    <img width="48%" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sujalxplores&theme=github">
   </picture>
 </p>
-<p>
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SujalXplores&theme=github-dark-blue&hide_border=true">
-    <img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com?user=SujalXplores&theme=default&hide_border=true">
+    <img width="48%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=SujalXplores&theme=default&hide_border=true">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sujalxplores&theme=github_dark&utcOffset=5.5">
-    <img height="170" alt="Productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sujalxplores&theme=github&utcOffset=5.5">
+    <img width="48%" alt="Productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sujalxplores&theme=github&utcOffset=5.5">
   </picture>
+</p>
+
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=SujalXplores&amp;label=Profile%20views&amp;color=586069&amp;style=flat">
 </p>
