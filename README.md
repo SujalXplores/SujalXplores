@@ -1,6 +1,4 @@
-Senior Frontend Engineer at **ZURU Tech**. I lead web architecture for real-time Canvas interfaces and built **Aurora**, our internal design system (60+ typed React components, 400+ icons).
-
-Outside work, I build zero-dependency UI primitives and AI developer tools.
+[![Holopin badges](https://holopin.me/sujalshah3234)](https://holopin.io/@sujalshah3234)
 
 **Building**
 
@@ -27,3 +25,26 @@ Outside work, I build zero-dependency UI primitives and AI developer tools.
 - [Understanding React Server Components](https://sujalshah.tech)
 - [Container Queries and `cq*` Units](https://sujalshah.tech)
 <!-- WRITING:END -->
+
+**Stats**
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sujalxplores&theme=github_dark">
+    <img height="170" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sujalxplores&theme=github">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sujalxplores&theme=github_dark">
+    <img height="170" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sujalxplores&theme=github">
+  </picture>
+</p>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SujalXplores&theme=github-dark-blue&hide_border=true">
+    <img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com?user=SujalXplores&theme=default&hide_border=true">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sujalxplores&theme=github_dark&utcOffset=5.5">
+    <img height="170" alt="Productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sujalxplores&theme=github&utcOffset=5.5">
+  </picture>
+</p>
